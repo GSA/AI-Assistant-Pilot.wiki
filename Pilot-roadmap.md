@@ -1,5 +1,3 @@
-# Product roadmap
-
 1. Identify Stakeholders, Roles and Responsibilities -- 1 Week, starting now
 
 2. Address Compliance Requirements -- 1 Week
