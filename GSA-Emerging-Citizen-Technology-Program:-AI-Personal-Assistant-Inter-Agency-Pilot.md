@@ -21,7 +21,7 @@ GSA’s Emerging Citizen Technology program includes the government-wide support
 * [Problem statement](https://github.com/GSA/AI-Assistant-Pilot/wiki/Problem-statement)
 * [Project hypothesis](https://github.com/GSA/AI-Assistant-Pilot/wiki/Project-hypothesis)
 * [Participating Concepts](https://github.com/GSA/AI-Assistant-Pilot/wiki/Participating-Concepts)
-* [Product roadmap](https://github.com/GSA/AI-Assistant-Pilot/wiki/Product-roadmap)
+* [Pilot roadmap](https://github.com/GSA/AI-Assistant-Pilot/wiki/Pilot-roadmap)
 
 ## Current status
 
