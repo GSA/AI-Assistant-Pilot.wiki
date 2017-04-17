@@ -25,4 +25,4 @@ GSA’s Emerging Citizen Technology program includes the government-wide support
 
 ## Current status
 
-We are currently processing concepts and ideas from Federal agencies and public services, and will post them to this Wiki. If you have ideas or suggestions, please email to Justin Herman, Emerging Citizen Technology program lad, at justin.herman@gsa.gov. 
+This Wiki is in development -- content should be populated by April 18, 2017. We are currently processing concepts and ideas from Federal agencies and public services, and will post them to this Wiki. If you have ideas or suggestions, please email to Justin Herman, Emerging Citizen Technology program lad, at justin.herman@gsa.gov. 
