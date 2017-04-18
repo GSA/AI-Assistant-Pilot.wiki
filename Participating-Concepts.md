@@ -4,6 +4,7 @@
 ### [Department of Homeland Security](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Homeland-Security)
 ### [Department of Housing and Urban Development](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Housing-and-Urban-Development)
 ### [Department of Labor](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Labor)
+### [Department of Transportation](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Transportation)
 ### [Federal Student Aid](https://github.com/GSA/AI-Assistant-Pilot/wiki/Federal-Student-Aid)
 ### [HHS Office of the National Coordinator of Health IT](https://github.com/GSA/AI-Assistant-Pilot/wiki/HHS-Office-of-the-National-Coordinator-of-Health-IT)
 ### [Internal Revenue Service](https://github.com/GSA/AI-Assistant-Pilot/wiki/Internal-Revenue-Service)
