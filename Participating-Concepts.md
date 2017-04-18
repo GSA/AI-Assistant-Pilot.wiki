@@ -4,6 +4,7 @@
 ### [Department of Housing and Urban Development](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Housing-and-Urban-Development)
 ### [Federal Student Aid](https://github.com/GSA/AI-Assistant-Pilot/wiki/Federal-Student-Aid)
 ### [HHS Office of the National Coordinator of Health IT](https://github.com/GSA/AI-Assistant-Pilot/wiki/HHS-Office-of-the-National-Coordinator-of-Health-IT)
+### [Internal Revenue Service](https://github.com/GSA/AI-Assistant-Pilot/wiki/Internal-Revenue-Service)
 ### [Law Library of Congress](https://github.com/GSA/AI-Assistant-Pilot/wiki/Law-Library-of-Congress)
 ### [National Archives and Records Administration](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Archives-and-Records-Administration)
 ### [NASA](https://github.com/GSA/AI-Assistant-Pilot/wiki/NASA)
