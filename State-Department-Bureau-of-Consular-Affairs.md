@@ -15,4 +15,9 @@ A:  The cost of your U.S. passport will depend on the type of passport you reque
  
 Q: Alexa, How long does it take to get a passport?
 A: For routine service it takes approximately six weeks to receive a passport from time of application. If you need a passport faster see “Get a Passport in a Hurry” https://travel.state.gov/content/passports/en/passports/services/expedited.html
+
+Point of Contact: 
+Natasha Tekeste-Jackson
+Tekeste-JacksonNM@state.gov
+(202)485-6152 
  
