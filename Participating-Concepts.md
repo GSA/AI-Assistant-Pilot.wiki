@@ -1,5 +1,6 @@
 ### [AIDS.gov](https://github.com/GSA/AI-Assistant-Pilot/wiki/AIDS.gov)
 ### [Consumer Financial Protection Bureau](https://github.com/GSA/AI-Assistant-Pilot/wiki/Consumer-Financial-Protection-Bureau)
+### [Department of Health and Human Services](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Health-and-Human-Services)
 ### [Department of Homeland Security](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Homeland-Security)
 ### [Department of Housing and Urban Development](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Housing-and-Urban-Development)
 ### [Federal Student Aid](https://github.com/GSA/AI-Assistant-Pilot/wiki/Federal-Student-Aid)
