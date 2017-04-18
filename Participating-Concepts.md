@@ -1,4 +1,1 @@
-# State Department 
-## Consular Affairs
-
-Our goal in CA is to engage and educate our domestic and international audiences via our social media platforms and website (www.travel.state.gov) on: travel safety alerts/warnings, applying or renewing passports/visas, country-specific travel information, timely updates on crisis situations, etc. Adapting new technologies such as AI would allow us to offer faster and precise customer service and connect with a wider audience in a untraditional way (in-person, social media, website); all while benefiting from emerging technology to suit the changing digital environment.  
+### [State Department Consular Affairs](https://github.com/GSA/AI-Assistant-Pilot/wiki/Consular-Affairs)
