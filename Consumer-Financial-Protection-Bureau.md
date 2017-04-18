@@ -1,0 +1,1 @@
+"We are hoping to see how an IPA may better support our need to provide consumers with just-in-time financial education to better help them navigate their financial choices and shop for or choose the solutions that works best for them. We do have a couple data sets that could be used, and also an API."
