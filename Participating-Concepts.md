@@ -1,3 +1,4 @@
+### [AIDS.gov](https://github.com/GSA/AI-Assistant-Pilot/wiki/AIDS.gov)
 ### [Consumer Financial Protection Bureau](https://github.com/GSA/AI-Assistant-Pilot/wiki/Consumer-Financial-Protection-Bureau)
 ### [Department of Housing and Urban Development](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Housing-and-Urban-Development)
 ### [HHS Office of the National Coordinator of Health IT](https://github.com/GSA/AI-Assistant-Pilot/wiki/HHS-Office-of-the-National-Coordinator-of-Health-IT)
