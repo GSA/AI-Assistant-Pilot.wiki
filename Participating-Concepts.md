@@ -20,6 +20,7 @@ Included are programs who have requested to participate in the AI Personal Assis
 ### [National Cancer Institute](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Cancer-Institute)
 ### [National Library of Medicine MedlinePlus](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine-MedlinePlus)
 ### [National Park Service](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Park-Service)
+### [NOAA](https://github.com/GSA/AI-Assistant-Pilot/wiki/NOAA)
 ### [Smithsonian Institutions](https://github.com/GSA/AI-Assistant-Pilot/wiki/Smithsonian-Institutions)
 ### [State Department Consular Affairs](https://github.com/GSA/AI-Assistant-Pilot/wiki/Consular-Affairs)
 ### [U.S. Small Business Administration](https://github.com/GSA/AI-Assistant-Pilot/wiki/U.S.-Small-Business-Administration)
