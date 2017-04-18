@@ -10,5 +10,6 @@
 ### [National Cancer Institute](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Cancer-Institute)
 ### [National Library of Medicine MedlinePlus](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine-MedlinePlus)
 ### [National Park Service](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Park-Service)
+### [Smithsonian Institutions](https://github.com/GSA/AI-Assistant-Pilot/wiki/Smithsonian-Institutions)
 ### [State Department Consular Affairs](https://github.com/GSA/AI-Assistant-Pilot/wiki/Consular-Affairs)
 ### [USA.gov](https://github.com/GSA/AI-Assistant-Pilot/wiki/USA.gov)
