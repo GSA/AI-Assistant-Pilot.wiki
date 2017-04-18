@@ -5,6 +5,7 @@
 ### [Law Library of Congress](https://github.com/GSA/AI-Assistant-Pilot/wiki/Law-Library-of-Congress)
 ### [National Archives and Records Administration](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Archives-and-Records-Administration)
 ### [NASA](https://github.com/GSA/AI-Assistant-Pilot/wiki/NASA)
+### [National Cancer Institute](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Cancer-Institute)
 ### [National Library of Medicine MedlinePlus](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine-MedlinePlus)
 ### [National Park Service](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Park-Service)
 ### [State Department Consular Affairs](https://github.com/GSA/AI-Assistant-Pilot/wiki/Consular-Affairs)
