@@ -1,0 +1,1 @@
+"We need to provide access to HIV Service Locations which includes: HIV Testing, Housing Assistance, Mental Health, Substance Abuse, Health Centers, Ryan White Care, and Family Planning. Data exists in API form https://www.aids.gov/locator/#api."
