@@ -8,7 +8,7 @@ A: No. According to the Department for Homeland Security, no individual needs to
  
 Q: Alexa, Where can I apply for a passport?
 A: Based on your location, I’ve found the following acceptance facilities:
--          Look up info from nearest acceptance facilities: https://iafdb.travel.state.gov/ Finds user’s nearest 10 facilities.
+Look up info from nearest acceptance facilities: https://iafdb.travel.state.gov/ Finds user’s nearest 10 facilities.
  
 Q: Alexa, How much does a US Passport cost?
 A:  The cost of your U.S. passport will depend on the type of passport you request and how quickly you need it. See https://travel.state.gov/content/passports/en/passports/information/fees.html for details.
