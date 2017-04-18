@@ -1,2 +1,2 @@
-The National Park Service wishes to communicate NPS alerts, events, and news as well as authoritative information about parks, campgrounds, and visitor centers via AI Personal Assistants in order to better serve our visitors.
-The NPS has an API live and accessible at https://developer.nps.gov/api/index.htm.
+"The National Park Service wishes to communicate NPS alerts, events, and news as well as authoritative information about parks, campgrounds, and visitor centers via AI Personal Assistants in order to better serve our visitors.
+The NPS has an API live and accessible at https://developer.nps.gov/api/index.htm."
