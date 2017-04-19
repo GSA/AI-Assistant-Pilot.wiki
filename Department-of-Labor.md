@@ -1,3 +1,3 @@
-**_Team Labor_** is ready to _go to work_ to teach Alexa some new skills.
+# Alexa, say "Hi" to  **Team Labor**... you two have a lot of work to do.
 
-Check back soon for an update of our team roster and skill school.
+_**Team Labor** is powered by the U.S.D.O.L. [Innovation Council](mailto:innovation@dol.gov), hard work, a commitment to improvement, and a healthy dose of coffee._
