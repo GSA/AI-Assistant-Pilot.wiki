@@ -23,6 +23,7 @@ Included are programs who have requested to participate in the AI Personal Assis
 ### [National Forest Service](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Forest-Service)
 ### [National Park Service](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Park-Service)
 ### [NOAA](https://github.com/GSA/AI-Assistant-Pilot/wiki/NOAA)
+### [Recreation.gov](https://github.com/GSA/AI-Assistant-Pilot/wiki/Recreation.gov)
 ### [Smithsonian Institutions](https://github.com/GSA/AI-Assistant-Pilot/wiki/Smithsonian-Institutions)
 ### [State Department Consular Affairs](https://github.com/GSA/AI-Assistant-Pilot/wiki/Consular-Affairs)
 ### [U.S. Small Business Administration](https://github.com/GSA/AI-Assistant-Pilot/wiki/U.S.-Small-Business-Administration)
