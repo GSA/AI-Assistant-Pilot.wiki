@@ -12,7 +12,6 @@ Included are programs who have requested to participate in the AI Personal Assis
 ### [Department of Labor](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Labor)
 ### [Department of Transportation](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Transportation)
 ### [Federal Student Aid](https://github.com/GSA/AI-Assistant-Pilot/wiki/Federal-Student-Aid)
-### [Gobierno.USA.gov](https://github.com/GSA/AI-Assistant-Pilot/wiki/Gobierno.USA.gov)
 ### [HHS Office of the National Coordinator of Health IT](https://github.com/GSA/AI-Assistant-Pilot/wiki/HHS-Office-of-the-National-Coordinator-of-Health-IT)
 ### [Internal Revenue Service](https://github.com/GSA/AI-Assistant-Pilot/wiki/Internal-Revenue-Service)
 ### [Law Library of Congress](https://github.com/GSA/AI-Assistant-Pilot/wiki/Law-Library-of-Congress)
@@ -28,4 +27,4 @@ Included are programs who have requested to participate in the AI Personal Assis
 ### [State Department Consular Affairs](https://github.com/GSA/AI-Assistant-Pilot/wiki/Consular-Affairs)
 ### [Transportation Security Administration](https://github.com/GSA/AI-Assistant-Pilot/wiki/Transportation-Security-Administration)
 ### [U.S. Small Business Administration](https://github.com/GSA/AI-Assistant-Pilot/wiki/U.S.-Small-Business-Administration)
-### [USA.gov](https://github.com/GSA/AI-Assistant-Pilot/wiki/USA.gov)
+### [USAgov](https://github.com/GSA/AI-Assistant-Pilot/wiki/USAgov)
