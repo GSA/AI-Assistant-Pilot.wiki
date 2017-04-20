@@ -1,3 +1,9 @@
+## Current status
+
+This Wiki is in development -- content should be populated by April 24, 2017. We are currently processing concepts and ideas from Federal agencies and public services, and will post them to this Wiki. If you have ideas or suggestions, please email to Justin Herman, Emerging Citizen Technology program lad, at justin.herman@gsa.gov. If you would like to be added to the wiki as a collaborator please email Justin with your Github user name and organization. 
+
+## The U.S. Federal AI Personal Assistant Pilot
+
 Welcome to GSA's Emerging Citizen Technology program's pilot for the effective, efficient and accountable introduction and benchmark of public service information integration into consumer-available AI Personal Assistants (IPAs) including Amazon Alexa, Google Assistant, Microsoft Cortana, and Facebook Messenger's chatbot service -- and in the process lay a strong foundation for opening our programs to self-service programs in the home, mobile devices, automobiles and further.  
  
 This pilot will require rapid development and will result in public service concepts reviewed by the platforms of your choosing, as well as the creation of a new field of shared resources and recommendations that any organization can use to deliver our program data into these emerging services. 
@@ -21,7 +27,3 @@ GSA’s Emerging Citizen Technology program includes the government-wide support
 * [Participating Concepts](https://github.com/GSA/AI-Assistant-Pilot/wiki/Participating-Concepts)
 * [Pilot roadmap](https://github.com/GSA/AI-Assistant-Pilot/wiki/Pilot-roadmap)
 * [Resources](https://github.com/GSA/AI-Assistant-Pilot/wiki/Resources) 
-
-## Current status
-
-This Wiki is in development -- content should be populated by April 24, 2017. We are currently processing concepts and ideas from Federal agencies and public services, and will post them to this Wiki. If you have ideas or suggestions, please email to Justin Herman, Emerging Citizen Technology program lad, at justin.herman@gsa.gov. If you would like to be added to the wiki as a collaborator please email Justin with your Github user name and organization. 
