@@ -18,8 +18,6 @@ While this first phase of the pilot includes read-only use of public data, agenc
 GSA’s Emerging Citizen Technology program includes the government-wide support of Artificial Intelligence for Citizens, Virtual and Augmented Reality, and SocialGov. Throughout the life of the pilot, findings will be shared, including next steps for the advancement of more automated, self-service access to public service information.
 
 ## Key documents
-* [Problem statement](https://github.com/GSA/AI-Assistant-Pilot/wiki/Problem-statement)
-* [Project hypothesis](https://github.com/GSA/AI-Assistant-Pilot/wiki/Project-hypothesis)
 * [Participating Concepts](https://github.com/GSA/AI-Assistant-Pilot/wiki/Participating-Concepts)
 * [Pilot roadmap](https://github.com/GSA/AI-Assistant-Pilot/wiki/Pilot-roadmap)
 * [Resources](https://github.com/GSA/AI-Assistant-Pilot/wiki/Resources) 
