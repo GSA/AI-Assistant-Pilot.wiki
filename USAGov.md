@@ -1,10 +1,12 @@
 **Problem Statement:**
 ---
-USAgov would like to respond to frequently asked questions in order to better share U.S. government information and services. Specifically, we would like to explore any opportunities in which artificial intelligence can supplement our current customer services such as [USA.gov](https://www.usa.gov/) and its Spanish counterpart [Gobierno.USA.gov](https://gobierno.usa.gov/), the USAgov call center and the USAgov social media platforms.
+We would like to respond to frequently asked questions in order to better share U.S. government information and services. Specifically, we would like to explore any opportunities in which artificial intelligence can supplement our current customer services through our websites call center and via our social media platforms. 
 
 **Product Strategy:**
 ---
-Housed within the General Services Administration’s (GSA) Technology Transformation Service (TTS), USAgov is the official portal for citizens to find information about the U.S. government. Our mission is to create and organize timely, needed government information and services and make them accessible anytime, anywhere, via the user’s channel of choice. 
+Housed within the General Services Administration’s (GSA) Technology Transformation Service (TTS), [USAGov](https://www.usa.gov/explore/) is a federal program managed by the U.S. General Services Administration. Our mission is to guide the public to tips and tools in English and in Spanish from hundreds of government agencies, departments, and programs. We manage the websites [USA.gov](https://www.usa.gov/) and [gobiernoUSA.gov](https://gobierno.usa.gov/) as well as [Kids.gov](https://kids.usa.gov/).
+
+We make it easy for people to discover official U.S. government information and services on the web with a quick search or by asking questions by [email](https://www.usa.gov/email), [chat](https://www.usa.gov/chat), or [phone](https://www.usa.gov/phone). All three of our sites also have active social media communities on [Facebook](https://www.facebook.com/USAgov), [Twitter](https://twitter.com/USAgov), [Instagram](https://www.instagram.com/usagov/), and [Snapchat](https://www.snapchat.com/add/usagov). Learn more [about us](https://www.usa.gov/explore/).
 
 As a result of our current efforts, we have voluminous data on what questions people ask when looking for public service information, the various ways people phrase the questions and what the answers to those questions are. 
 
@@ -17,11 +19,11 @@ As a result of our current efforts, we have voluminous data on what questions pe
 
 **Resources:**
 ---
-USAgov offers a variety of APIs and data feeds here - https://www.usa.gov/developer#item-211492
+Documentation for the USAGov Platform API can be found [here](https://platform-api.usa.gov/). In addition to this interactive documentation, we also have information on how to use the API available on [GitHub](https://github.com/usagov/USAGov-Platform-API-Documentation/wiki).
 
 **Example queries supported by current public data for USA.gov:**
 ---
-Q: Alexa, ask USAgov “Do I need to change my address when I move?”  
+Q: Alexa, ask USAGov “Do I need to change my address when I move?”  
 A: Start with the U.S. Postal Service. You may also need to update your address with the IRS, the Social Security Administration and your state's department of motor vehicles. Would you like to add this to your To-Do list? https://www.usa.gov/moving#item-37197
 
 Q: Alexa, ask USAGov “How do I report identity theft?”  
@@ -56,8 +58,8 @@ A: Si desea solicitar ayuda financiera del Gobierno federal para sus estudios su
 Q: ¿Cómo puedo ayudar a un familiar a inmigrar Estados Unidos?  
 A: Su condición migratoria determina qué familiares pueden ser elegibles para recibir los beneficios de inmigración. Para ayudar a un miembro de su familia a emigrar a Estados Unidos, usted debe ser ciudadano de Estados Unidos, residente permanente (en posesión de una tarjeta verde) o refugiado admitido como tal en los últimos 2 años o asilado al que se le concedió asilo en los últimos 2 años. Visite [gobiernousa.gov/tramites-migratorios](https://gobiernousa.gov/tramites-migratorios) para más información.
 
-Q: ¿Cómo puedo y a quién debería reportar un fraude o una estafa?  
-A: Usted puede presentar quejas sobre productos o servicios, fraudes o estafas a las autoridades. Identifique el tipo de estafa visitando nuestra página [gobiernousa.gov/quejas-estafas](https://gobiernousa.gov/quejas-estafas). Allí encontrará información sobre cómo resolver su queja y reportarla a las autoridades correspondientes.
+Q: ¿Cómo puedo y a quién debo reportar un fraude o una estafa?  
+A: Usted puede reportar los fraudes o estafas a las autoridades para que el Gobierno las investigue. Visite [gobiernousa.gov/quejas-estafas](https://gobiernousa.gov/quejas-estafas) para encontrar los pasos para reportar una estafa o un fraude a las autoridades correspondientes.  
 
 Q: ¿Cómo verifico el estatus de mi caso de inmigración?  
 A: Hay dos maneras de averiguar el estatus de sus trámites de inmigración: por internet o por teléfono al 1-800-375-5283 o al 1-800-767-1833 para personas con discapacidades auditivas. Visite [gobiernousa.gov/tramites-migratorios](https://gobiernousa.gov/tramites-migratorios) para conocer los detalles.
