@@ -5,6 +5,7 @@ Included are programs who have requested to participate in the AI Personal Assis
 
 ### [AIDS.gov](https://github.com/GSA/AI-Assistant-Pilot/wiki/AIDS.gov)
 ### [Department of Energy](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Energy)
+### [Defense Logistics Agency](https://github.com/GSA/AI-Assistant-Pilot/wiki/Defense-Logistics-Agency)
 ### [Consumer Financial Protection Bureau](https://github.com/GSA/AI-Assistant-Pilot/wiki/Consumer-Financial-Protection-Bureau)
 ### [Department of Health and Human Services](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Health-and-Human-Services)
 ### [Department of Homeland Security](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Homeland-Security)
