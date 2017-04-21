@@ -1,4 +1,4 @@
-SBA helps aspiring entrepreneurs and existing small business owners access the resources they need to support their enterprise.
+SBA helps aspiring entrepreneurs and existing small business owners access resources they need to grow their enterprise.
 
 Example queries supported by current public data include -
  
