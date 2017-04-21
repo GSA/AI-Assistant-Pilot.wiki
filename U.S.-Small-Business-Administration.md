@@ -1,4 +1,7 @@
-"Example queries supported by current public data: 
+SBA helps aspiring entrepreneurs and existing small business owners access the resources they need to support their enterprise.
+
+Example queries supported by current public data include -
+ 
 Q: “Alexa/Google Home/etc, ask SBA for small business workshops near me.”
 A: "Based on your current location, I have found the following events and mentors..."
 <look up information from SBA.gov calendar and/or Resource Locator>
