@@ -2,7 +2,7 @@
 
 This Wiki is in development -- content should be populated by April 24, 2017. We are currently processing concepts and ideas from Federal agencies and public services, and will post them to this Wiki. If you have ideas or suggestions, please email to Justin Herman, Emerging Citizen Technology program lead, at justin.herman@gsa.gov. If you would like to be added to the wiki as a collaborator please email Justin with your Github user name and organization. 
 
-### The U.S. Federal AI Personal Assistant Pilot
+# The U.S. Federal AI Personal Assistant Pilot
 
 ## Key documents
 * [Participating Concepts](https://github.com/GSA/AI-Assistant-Pilot/wiki/Participating-Concepts)
