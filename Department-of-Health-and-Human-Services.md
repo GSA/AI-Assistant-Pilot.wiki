@@ -1,21 +1,22 @@
 HHS has presented four business cases:
 
-1. **Smokefree **- program that gives 24/7 encouragement, advice and tips for becoming smokefree and being healthier
+1. **Smokefree** - program that gives 24/7 encouragement, advice and tips for becoming smokefree and being healthier
 
 _Example:_
 Q: “Alexa, ask Smokefree for benefits of not smoking for two weeks.”
 
 2. **Healthy Baby** – Answers questions about pregnancy, child birth and beyond, timed to the stage of pregnancy or the baby’s date of birth
 
-_Example:_
+_Examples:_
 Q: “Alexa, ask Healthy Baby what are tips for burping a baby.”
+Q: “Alexa, ask Healthy Baby for the nearest vaccination clinic near me.”
 
-3. Food Safety – Provide answers to questions like what temperature should my turkey be? Are my leftovers still safe to eat?, etc.
+3. **Food Safety** – Provide answers to questions like what temperature should my turkey be? Are my leftovers still safe to eat?, etc.
 
 _Example:_
 Q: “Alexa, ask Food Safety if raw chicken refrigerated for 3 days is safe to eat.”
 
-4. MedlinePlus - Trusted health information about symptoms, causes, treatment and prevention for over 1,000 diseases, illnesses, health conditions and wellness issues
+4. **MedlinePlus** - Trusted health information about symptoms, causes, treatment and prevention for over 1,000 diseases, illnesses, health conditions and wellness issues
 
 _Example:_
 Q: “Alexa, ask MedlinePlus what are symptoms of zika virus.”
@@ -27,4 +28,4 @@ Q: “Alexa, ask MedlinePlus what are symptoms of zika virus.”
 
 
 
-Q: “Alexa, ask Healthy Baby for the nearest vaccination clinic near me.”
+
