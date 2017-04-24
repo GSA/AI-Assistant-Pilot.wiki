@@ -19,8 +19,10 @@ A: For routine service it takes approximately six weeks to receive a passport fr
 *****
 The Bureau of Consular Affairs has released a new online service to more widely share the Department’s Travel Warnings and Travel Alerts. The new Application Programming Interface (API) allows developers to access these particular datasets and integrate them into websites and mobile applications such as tourism guides and online travel agencies. Once a dataset is programmed into a third-party site or application, that platform can then display to consumers Travel Warnings and Alerts pulled directly from Travel.State.Gov. For example, a consumer who purchases a plane ticket through an online travel agency may then, within that same website view the latest security information aboutthe destination country. Making this information more accessible to the traveling public directly supports the critical Department mission of protecting the lives and safety of U.S. citizens overseas. 
  
-Developers will be able to access the datasets in the Amazon Elastic Compute Cloud via this link on travel.state.gov or through Data.gov. The Department will continue to maintain RSS feeds for this information, as well.
-
+Developers will be able to access the datasets in the Amazon Elastic Compute Cloud via travel.state.gov or through Data.gov. The State Department will continue to maintain RSS feeds for this information, as well. Our APIs are currently available here:
+https://cadataapi.state.gov
+https://cadatacatalog.state.gov/dataset
+https://catalog.data.gov/dataset?q=&sort=metadata_modified+desc&publisher=U.S.+Department+of+State&ext_location=&ext_bbox=&ext_prev_extent=-142.03125%2C8.754794702435605%2C-59.0625%2C61.77312286453148
 
 Point of Contact: 
 Natasha Tekeste-Jackson
