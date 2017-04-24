@@ -16,6 +16,10 @@ A:  The cost of your U.S. passport will depend on the type of passport you reque
 Q: Alexa, How long does it take to get a passport?
 A: For routine service it takes approximately six weeks to receive a passport from time of application. If you need a passport faster see “Get a Passport in a Hurry” https://travel.state.gov/content/passports/en/passports/services/expedited.html
 
+*****
+The Bureau of Consular Affairs has released a new online service to more widely share the Department’s Travel Warnings and Travel Alerts. The new Application Programming Interface (API) allows developers to access these particular datasets and integrate them into websites and mobile applications such as tourism guides and online travel agencies. Once a dataset is programmed into a third-party site or application, that platform can then display to consumers Travel Warnings and Alerts pulled directly from Travel.State.Gov. For example, a consumer who purchases a plane ticket through an online travel agency may then, within that same website view the latest security information aboutthe destination country. Making this information more accessible to the traveling public directly supports the critical Department mission of protecting the lives and safety of U.S. citizens overseas. 
+ 
+
 Point of Contact: 
 Natasha Tekeste-Jackson
 Tekeste-JacksonNM@state.gov
