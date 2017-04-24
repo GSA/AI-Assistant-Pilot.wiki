@@ -14,10 +14,10 @@ The NPS has an API and documentation live and accessible at https://developer.np
 
 API resources include:
 * **Alerts** - Alerts communicate information about hazardous, potentially hazardous, or changing conditions that may affect a visit to a national park. Alert data includes the type of alert, title, description, and optional link to additional information.
-* **Campgrounds** - Campground data includes location, contact, operating hours, site amenities, fee, and accessibility information for campgrounds in national parks At least one representative photo of each campground is available Some parks have multiple campgrounds of a variety of types (eg, developed or primitive); others have none.
+* **Campgrounds** - Campground data includes location, contact, operating hours, site amenities, fee, and accessibility information for campgrounds in national parks. At least one representative photo of each campground is available Some parks have multiple campgrounds of a variety of types (eg, developed or primitive); others have none.
 * **Events** - Event data includes information about the date, time, fee, and description of events taking place in national parks.
 * **News Releases** - News release data includes a title, abstract, and link to national park news releases, as well as an optional image.
-* **Parks** - Park basics data includes location, contact, operating hours, and entrance fee/pass information for each national park At least five photos of each park are also available.
+* **Parks** - Park basics data includes location, contact, operating hours, and entrance fee/pass information for each national park. At least five photos of each park are also available.
 * **Visitor Centers** - Visitor center data includes location, contact, and operating hours information for visitor centers and other visitor contact facilities in national parks At least one visitor center is listed for each park; some parks with multiple visitor centers may include information about more than one.
 
 ## Team
