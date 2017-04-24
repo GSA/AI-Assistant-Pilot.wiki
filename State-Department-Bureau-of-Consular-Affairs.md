@@ -22,7 +22,9 @@ The Bureau of Consular Affairs has released a new online service to more widely 
 Developers will be able to access the datasets in the Amazon Elastic Compute Cloud via travel.state.gov or through Data.gov. The State Department will continue to maintain RSS feeds for this information, as well. Our APIs are currently available here:
 
 https://cadataapi.state.gov
+
 https://cadatacatalog.state.gov/dataset
+
 https://catalog.data.gov/dataset?q=&sort=metadata_modified+desc&publisher=U.S.+Department+of+State&ext_location=&ext_bbox=&ext_prev_extent=-142.03125%2C8.754794702435605%2C-59.0625%2C61.77312286453148
 
 Point of Contact: 
