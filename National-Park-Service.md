@@ -4,7 +4,7 @@ The National Park Service wishes to communicate NPS alerts, events, and news as 
 ## Resources
 The NPS has an API and documentation live and accessible at https://developer.nps.gov/api/index.htm.
 
-Resources include:
+API resources include:
 * **Alerts** - Alerts communicate information about hazardous, potentially hazardous, or changing conditions that may affect a visit to a national park. Alert data includes the type of alert, title, description, and optional link to additional information.
 * **Campgrounds** - Campground data includes location, contact, operating hours, site amenities, fee, and accessibility information for campgrounds in national parks At least one representative photo of each campground is available Some parks have multiple campgrounds of a variety of types (eg, developed or primitive); others have none.
 * **Events** - Event data includes information about the date, time, fee, and description of events taking place in national parks.
