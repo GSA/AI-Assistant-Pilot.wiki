@@ -1,6 +1,14 @@
 ## Vision
 The National Park Service wishes to communicate NPS alerts, events, and news as well as authoritative information about parks, campgrounds, and visitor centers via AI Personal Assistants in order to better serve our visitors.
 
+Sample questions that digital assistants could answer using existing data include:
+* What National Park Service sites are in [state]?
+* Are there any active alerts at [park]?
+* What events are happening today at [park]?
+* Are there any campgrounds at [park]?
+* Do any campgrounds at [park] accept 40' long RVs?
+* What are the hours for [visitor center] at [park]?
+
 ## Resources
 The NPS has an API and documentation live and accessible at https://developer.nps.gov/api/index.htm.
 
