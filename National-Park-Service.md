@@ -5,7 +5,7 @@ Sample questions that digital assistants could answer using existing data includ
 * What National Park Service sites are in [state]?
 * Are there any active alerts at [park]?
 * What events are happening today at [park]?
-* Are there any campgrounds at [park]?
+* Are there campgrounds at [park]?
 * Does [campground] accept 40' long RVs?
 * What are the hours for [visitor center] at [park]?
 
