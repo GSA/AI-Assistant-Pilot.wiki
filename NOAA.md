@@ -17,3 +17,9 @@ We welcome a variety of A.I. Personal Assistant questions such as:
 And many more...
 
 **NOAA National Weather Service API Documentation**: https://forecast-v3.weather.gov/documentation 
+
+**Contacts for this project**
+
+allison.soussi-tanani@noaa.gov - NOAA Hq. CIO Office
+genevieve.contey@noaa.gov - NOAA Hq. Communications
+corey.pieper@noaa.gov - NWS Hq. Communications
