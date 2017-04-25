@@ -18,7 +18,7 @@ _Example:_
 Q: “Alexa, ask MedlinePlus what are symptoms of zika virus.”
 POC: [Fedora Braverman](mailto:braverf@mail.nlm.nih.gov) 
 
-Please contact [Coqui Aspiazu](mailto:maria.aspiazu@hhs.gov) if you want to be part of this team. 
+Please contact [Coqui Aspiazu](mailto:maria.aspiazu@hhs.gov) if you want to be part of team HHS. 
 
 
 
