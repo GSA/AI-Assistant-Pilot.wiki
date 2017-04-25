@@ -13,7 +13,9 @@ Space for Development Resources and Information:
 - Amazon Alexa Skills Kit: https://developer.amazon.com/alexa-skills-kit
 - [Getting Started with the Alexa Skills Kit](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/getting-started-guide)
 - [Alexa Voice Service](https://developer.amazon.com/alexa-voice-service)
-
+- [Training for the Alexa Skills Kit](https://developer.amazon.com/alexa-skills-kit/alexa-skills-developer-training#BEGINNER)
+- [Alexa Skills Kit Voice Design Handbook](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/alexa-skills-kit-voice-design-handbook) | [Best Practices](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/alexa-skills-kit-voice-design-best-practices)
+- [Amazon Developer Forums](https://forums.developer.amazon.com/spaces/165/index.html)
 
 ***
 
