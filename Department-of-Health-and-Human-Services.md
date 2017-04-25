@@ -17,7 +17,7 @@ Q: “Alexa, ask Food Safety if raw chicken refrigerated for 3 days is safe to e
 _Example:_
 Q: “Alexa, ask MedlinePlus what are symptoms of zika virus.”
 
-Please contact @coquiaspiazu if you want to be part of this team. 
+Please contact Coqui Aspiazu if you want to be part of this team. 
 
 
 
