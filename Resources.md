@@ -32,6 +32,10 @@ Space for Development Resources and Information:
 
 ### Facebook Messenger
 - Facebook Messenger for Developers: https://developers.facebook.com/docs/messenger-platform
+- [Getting Started with Facebook Messenger](https://developers.facebook.com/docs/messenger-platform/getting-started)
+- [Feature Guides](https://developers.facebook.com/docs/messenger-platform/guides)
+- [Page Messaging Insights API](https://developers.facebook.com/docs/messenger-platform/insights/page-messaging)
+- [Designing Resources](https://developers.facebook.com/docs/messenger-platform/design-resources)
 
 
 ***
