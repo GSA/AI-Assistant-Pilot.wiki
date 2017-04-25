@@ -11,6 +11,8 @@ Space for Development Resources and Information:
 
 ### Amazon Alexa
 - Amazon Alexa Skills Kit: https://developer.amazon.com/alexa-skills-kit
+- [Getting Started with the Alexa Skills Kit](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/getting-started-guide)
+- [Alexa Voice Service](https://developer.amazon.com/alexa-voice-service)
 
 
 ***
