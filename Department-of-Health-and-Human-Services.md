@@ -12,6 +12,7 @@ Q: “Alexa, ask Healthy Baby for the nearest vaccination clinic near me.”
 3. **Food Safety** – Provide answers to questions like what temperature should my turkey be? Are my leftovers still safe to eat?, etc.
 _Example:_
 Q: “Alexa, ask Food Safety if raw chicken refrigerated for 3 days is safe to eat.”
+POC: [Stephanie Hill](mailto:stephanie.hill@hhs.gov) 
 
 4. **MedlinePlus** - Trusted health information about symptoms, causes, treatment and prevention for over 1,000 diseases, illnesses, health conditions and wellness issues
 _Example:_
