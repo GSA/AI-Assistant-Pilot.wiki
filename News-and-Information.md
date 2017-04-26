@@ -1,0 +1,1 @@
+* [GSA launches new AI, Virtual Reality, and Authentication Programs](https://www.digitalgov.gov/2016/10/26/gsa-launches-new-ai-virtual-reality-and-authentication-programs/) (DigitalGov.gov)
