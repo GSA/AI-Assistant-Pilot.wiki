@@ -2,11 +2,12 @@
 
 ## Current status
 
-_This Wiki is in development -- as of Tuesday, April 25, content is still in the process of updating due to overwhelming interest from both the public and private sectors, and the fact that this is the first open source project for many of the participants. Which is a great challenge to have. We are currently processing concepts and ideas from Federal agencies and public services, and will post them to this Wiki._
+_This Wiki is in development -- as of Wednesday, April 26, content is still in the process of updating due to overwhelming interest from both the public and private sectors, and the fact that this is the first open source project for many of the participants. Which is a great challenge to have. We are currently processing concepts and ideas from Federal agencies and public services, and will post them to this Wiki._
 
 _If you have ideas or suggestions, please email to Justin Herman, Emerging Citizen Technology program lead, at justin.herman@gsa.gov. If you would like to be added to the wiki as a collaborator please email Justin with your Github user name and organization._
 
 ## Key documents
+* [What you can do to help](https://github.com/GSA/AI-Assistant-Pilot/wiki/What-you-can-do-to-help) (updated daily)
 * [Participating Concepts](https://github.com/GSA/AI-Assistant-Pilot/wiki/Participating-Concepts)
 * [Pilot roadmap](https://github.com/GSA/AI-Assistant-Pilot/wiki/Pilot-roadmap)
 * [Resources](https://github.com/GSA/AI-Assistant-Pilot/wiki/Resources) 
