@@ -8,7 +8,7 @@ _If you have ideas or suggestions, please email to Justin Herman, Emerging Citiz
 
 ## Key documents
 * [What you can do to help](https://github.com/GSA/AI-Assistant-Pilot/wiki/What-you-can-do-to-help) (updated daily)
-* [Participating Concepts](https://github.com/GSA/AI-Assistant-Pilot/wiki/Participating-Concepts)(in process of daily updates and additions)
+* [Participating Concepts](https://github.com/GSA/AI-Assistant-Pilot/wiki/Participating-Concepts) (in process of daily updates and additions)
 * [Pilot roadmap](https://github.com/GSA/AI-Assistant-Pilot/wiki/Pilot-roadmap)
 * [Resources](https://github.com/GSA/AI-Assistant-Pilot/wiki/Resources) 
 
