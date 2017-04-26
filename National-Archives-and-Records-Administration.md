@@ -1,3 +1,5 @@
-"After some discussion last week, we decided that the following mission would be best to start:
-Allow people to find out what events are going on at the National Archives, e.g. if a tourist/visitor was outside the Archives building and asked "What's going on at the National Archives today?"
-To address this mission, we would build a API off of our events calendar in Drupal. We could do this quickly to coincide with the pilot."
+## Events Calendar
+
+We intend to allow people, e.g. a tourist/visitor, to find out what events are taking place at a National Archives facility by asking **"What's going on at the National Archives today?"** or another similar question.
+
+To accomplish this, we will leverage the data in our [events calendar](https://www.archives.gov/calendar) built in Drupal.
