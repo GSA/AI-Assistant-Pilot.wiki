@@ -4,6 +4,7 @@ For media queries about this pilot or the Emerging Citizen Technologies program,
 * [GSA launches new AI, Virtual Reality, and Authentication Programs](https://www.digitalgov.gov/2016/10/26/gsa-launches-new-ai-virtual-reality-and-authentication-programs/) (DigitalGov.gov)
 * [Sharing Public Service Visions for Virtual Reality and Artificial Intelligence](https://medium.com/@DigitalGov/sharing-public-service-visions-for-virtual-reality-and-artificial-intelligence-f3d6418fad5f) (GSA Medium)
 * [Alexa, can you tell me about GSA'S virtual assistant pilot?](http://www.nextgov.com/emerging-tech/2017/03/alexa-can-you-tell-me-about-gsas-virtual-assistant-pilot/136457/) (Nextgov)
+* [Democratizing AI for agencies](https://gcn.com/articles/2017/04/19/ai-via-cognitive-services.aspx) (GCN)
 
 ### Launch
 * [Federal Pilot to Integrate Public Services Into Intelligent Personal Assistants](https://www.digitalgov.gov/2017/04/24/federal-pilot-to-integrate-public-services-into-intelligent-personal-assistants/) (DigitalGov.gov)
