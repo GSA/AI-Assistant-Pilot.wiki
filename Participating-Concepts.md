@@ -12,6 +12,7 @@ Included are programs who have requested to participate in the AI Personal Assis
 ### [Department of Housing and Urban Development](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Housing-and-Urban-Development)
 ### [Department of Labor](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Labor)
 ### [Department of Transportation](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Transportation)
+### [Federal Bureau of Investigation](https://github.com/GSA/AI-Assistant-Pilot/wiki/Federal-Bureau-of-Investigation)
 ### [Federal Student Aid](https://github.com/GSA/AI-Assistant-Pilot/wiki/Federal-Student-Aid)
 ### [HHS Office of the National Coordinator of Health IT](https://github.com/GSA/AI-Assistant-Pilot/wiki/HHS-Office-of-the-National-Coordinator-of-Health-IT)
 ### [Internal Revenue Service](https://github.com/GSA/AI-Assistant-Pilot/wiki/Internal-Revenue-Service)
