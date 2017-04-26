@@ -1,1 +1,2 @@
 * [GSA launches new AI, Virtual Reality, and Authentication Programs](https://www.digitalgov.gov/2016/10/26/gsa-launches-new-ai-virtual-reality-and-authentication-programs/) (DigitalGov.gov)
+* [Sharing Public Service Visions for Virtual Reality and Artificial Intelligence](https://medium.com/@DigitalGov/sharing-public-service-visions-for-virtual-reality-and-artificial-intelligence-f3d6418fad5f) (GSA Medium)
