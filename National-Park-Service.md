@@ -1,5 +1,5 @@
 ## Vision
-The National Park Service wishes to communicate NPS alerts, events, and news as well as authoritative information about parks, campgrounds, and visitor centers via AI Personal Assistants in order to better serve our visitors.
+The National Park Service will communicate NPS alerts, events, and news as well as additional authoritative information about parks, campgrounds, and visitor centers via AI Personal Assistants in order to better serve our visitors.
 
 Sample questions that digital assistants could answer using existing data include:
 * What National Park Service sites are in [state]?
