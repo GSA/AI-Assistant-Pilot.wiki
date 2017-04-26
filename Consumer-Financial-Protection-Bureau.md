@@ -1,1 +1,19 @@
-"We are hoping to see how an IPA may better support our need to provide consumers with just-in-time financial education to better help them navigate their financial choices and shop for or choose the solutions that works best for them. We do have a couple data sets that could be used, and also an API."
+We are interested in seeing the opportunity for people to get answers to financial questions and to provide just-in-time financial education to better help them navigate their financial choices and shop for or choose the solutions that works best for them. 
+
+# Ask CFPB
+
+We currently provide services for people to search for answers to financial questions in “[Ask CFPB](https://www.consumerfinance.gov/askcfpb/)” which also has very similar content adjusted in a knowledge management system for person-to-person interaction with our call center within Consumer Response.
+
+**Examples of questions:**
+
+Q: “Alexa, ask CFPB if I should respond to a debt collector” 
+
+Q: “Alexa, ask CFPB what a Perkins Loan is”
+
+Q: “Alexa, ask CFPB if I should chose a federal or private student loan”
+
+Q: “Alexa, ask CFPB what a balloon loan is” 
+
+Q: “Alexa, ask CFPB what costs will I have to pay as part of taking out a mortgage loan”
+
+Q: “Alexa, ask CFPB what my 6 and 8 year old children should know about money at that age, and what I can I do to help”
