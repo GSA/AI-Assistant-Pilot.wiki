@@ -13,3 +13,4 @@ For media queries about this pilot or the Emerging Citizen Technologies program,
 * [Educating Alexa: Feds Look to Make Public Service Info Available Through AI Personal Assistants](http://www.govtech.com/civic/Educating-Alexa-Feds-Looks-to-Make-Public-Service-Info-Available-Through-AI-Personal-Assistants.html) (Government Technology)
 * [GSA to Deliver Public Service Info via Consumer Virtual Assistants](http://www.executivegov.com/2017/04/gsa-launches-program-to-deliver-public-service-info-via-consumer-virtual-assistants/) (ExecutiveGov)
 * [GSA looking at potential use of intelligent personal assistants](https://federalnewsradio.com/federal-headlines/2017/04/gsa-looking-at-potential-use-of-intelligent-personal-assistants/) (Federal News Radio)
+* [Agencies look to digital personal assistants to lay foundation for self-service](https://www.fedscoop.com/agencies-look-digital-personal-assistants-lay-foundation-self-service/) (Fedscoop)
