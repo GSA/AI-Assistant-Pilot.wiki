@@ -9,7 +9,7 @@ In the works.
 # Identification of supporting public data sets/APIs
 Developer information, including APIs - [https://medlineplus.gov/fordevelopers.html](https://medlineplus.gov/fordevelopers.html)
 # Team Members
-* Raymond Bryson, [@abcdefg-HI](https://github.com/abcdefg-hi) on Github
-* Katherine Masterton
-* Fedora Braverman
+* [Raymond Bryson](mailto:raymond.bryson@nih.gov), [@abcdefg-HI](https://github.com/abcdefg-hi) on Github
+* [Katherine Masterton](mailto:katherine.masterton@nih.gov)
+* [Fedora Braverman](mailto:braverf@mail.nlm.nih.gov)
 * Stephanie Dennis
