@@ -11,4 +11,5 @@ Developer information, including APIs - [https://medlineplus.gov/fordevelopers.h
 # Team Members
 * Raymond Bryson, [@abcdefg-HI](https://github.com/abcdefg-hi) on Github
 * Katherine Masterton
+* Fedora Braverman
 * Stephanie Dennis
