@@ -17,7 +17,7 @@ POC: [Stephanie Hill](mailto:stephanie.hill@hhs.gov)
 4. **MedlinePlus** - Trusted health information about symptoms, causes, treatment and prevention for over 1,000 diseases, illnesses, health conditions and wellness issues
 _Example:_
 Q: “Alexa, ask MedlinePlus what are symptoms of zika virus.”
-POC: [Fedora Braverman](mailto:braverf@mail.nlm.nih.gov) 
+[The MedlinePlus wiki page on Github.](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine---MedlinePlus)
 
 Please contact [Coqui Aspiazu](mailto:maria.aspiazu@hhs.gov) if you want to be part of team HHS. 
 
