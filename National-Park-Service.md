@@ -25,3 +25,4 @@ API resources include:
 * Matt Poyner (matt_poyner@nps.gov)
 * Mike Tangorre (michael_tangorre@contractor.nps.gov)
 * Todd M. Edgar (todd_edgar@nps.gov)
+* Trevor Cole (trevor_cole@nps.gov)
