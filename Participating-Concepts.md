@@ -20,7 +20,7 @@ Included are programs who have requested to participate in the AI Personal Assis
 ### [National Institute of Standards and Technology: Physical Measurement Laboratory](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Institute-of-Standards-and-Technology:-Physical-Measurement-Laboratory)
 ### [NASA](https://github.com/GSA/AI-Assistant-Pilot/wiki/NASA)
 ### [National Cancer Institute](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Cancer-Institute)
-### [National Library of Medicine MedlinePlus](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine-MedlinePlus)
+### [National Library of Medicine MedlinePlus](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine---MedlinePlus)
 ### [National Forest Service](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Forest-Service)
 ### [National Park Service](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Park-Service)
 ### [NOAA](https://github.com/GSA/AI-Assistant-Pilot/wiki/NOAA)
