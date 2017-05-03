@@ -56,3 +56,28 @@ User: Alexa, ask NIST metric, to tell me the definition of a meter.
 	Answer: The meter is the SI unit of length and is defined as the length of the path traveled by light in vacuum during the time interval of 1/299 792 458 of a second. (given by the MetricDefinitionsIntent)  
 User: Alexa, ask NIST metric, to give me the definition of a meter.  
 	Answer: The meter is the SI unit of length and is defined as the length of the path traveled by light in vacuum during the time interval of 1/299 792 458 of a second. (given by the MetricDefinitionsIntent)
+
+User: Alexa, ask NIST metric, what is the temperature on the surface of the sun in Celsius?  
+	Answer: The temperature on the surface of the sun is 5,600 degrees Celsius. (given by the MetricConversionsIntent)  
+User: Alexa, ask NIST metric, what’s the temperature on the surface of the sun in Celsius?  
+	Answer: The temperature on the surface of the sun is 5,600 degrees Celsius. (given by the MetricConversionsIntent)  
+User: Alexa, ask NIST metric, to give me the temperature on the surface of the sun in Celsius.  
+	Answer: The temperature on the surface of the sun is 5,600 degrees Celsius. (given by the MetricConversionsIntent)  
+User: Alexa, ask NIST metric, to tell me the temperature on the surface of the sun in Celsius.  
+	Answer: The temperature on the surface of the sun is 5,600 degrees Celsius. (given by the MetricConversionsIntent)  
+User: Alexa, ask NIST metric, how hot is the surface of the sun in Celsius?  
+	Answer: The temperature on the surface of the sun is 5,600 degrees Celsius. (given by the MetricConversionsIntent)  
+User: Alexa, ask NIST metric, what is the temperature on the surface of the sun?  
+	Answer: The temperature on the surface of the sun is 5,600 degrees Celsius or 5,900 degrees Kelvin or 10,100 degrees Fahrenheit. (given by the MetricConversionsIntent)  
+User: Alexa, ask NIST metric, what’s the temperature on the surface of the sun?  
+	Answer: The temperature on the surface of the sun is 5,600 degrees Celsius or 5,900 degrees Kelvin or 10,100 degrees Fahrenheit. (given by the MetricConversionsIntent)  
+User: Alexa, ask NIST metric, how hot is the surface of the sun?  
+	Answer: The temperature on the surface of the sun is 5,600 degrees Celsius or 5,900 degrees Kelvin or 10,100 degrees Fahrenheit. (given by the MetricConversionsIntent)  
+User: Alexa, ask NIST metric, what is the temperature on the surface of the sun?  
+	Answer: The temperature on the surface of the sun is 5,600 degrees Celsius or 5,900 degrees Kelvin or 10,100 degrees Fahrenheit. (given by the MetricConversionsIntent)  
+User: Alexa, ask NIST metric, what’s the temperature on the surface of the sun?  
+	Answer: The temperature on the surface of the sun is 5,600 degrees Celsius or 5,900 degrees Kelvin or 10,100 degrees Fahrenheit. (given by the MetricConversionsIntent)  
+User: Alexa, ask NIST metric, to give me the temperature on the surface of the sun.  
+	Answer: The temperature on the surface of the sun is 5,600 degrees Celsius or 5,900 degrees Kelvin or 10,100 degrees Fahrenheit. (given by the MetricConversionsIntent)  
+User: Alexa, ask NIST metric, to tell me the temperature on the surface of the sun.  
+	Answer: The temperature on the surface of the sun is 5,600 degrees Celsius or 5,900 degrees Kelvin or 10,100 degrees Fahrenheit. (given by the MetricConversionsIntent)
