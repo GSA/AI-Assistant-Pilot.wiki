@@ -27,6 +27,27 @@ User: Alexa, ask NIST metric, to tell me the thickness of a dime.
 User: Alexa, ask NIST metric, to give me the thickness of a dime.  
 	Answer: 1 millimeter (given by EverdayEstimationIntent)  
 
+User: Alexa, ask NIST metric, what does the prefix yotta mean?  
+	Answer: The prefix yotta means septillion. (given by the PrefixesIntent)  
+User: Alexa, ask NIST metric, what does the prefix yotta stand for?  
+	Answer: The prefix yotta means septillion. (given by the PrefixesIntent)  
+User: Alexa, ask NIST metric, what’s the definition of the prefix yotta?  
+	Answer: The prefix yotta means septillion. (given by the PrefixesIntent)  
+User: Alexa, ask NIST metric, what is the definition of the prefix yotta?  
+	Answer: The prefix yotta means septillion. (given by the PrefixesIntent)  
+User: Alexa, ask NIST metric, to give me the definition of the prefix yotta.  
+	Answer: The prefix yotta means septillion. (given by the PrefixesIntent)  
+User: Alexa, ask NIST metric, to tell me the definition of the prefix yotta.  
+	Answer: The prefix yotta means septillion. (given by the PrefixesIntent)  
+User: Alexa, ask NIST metric, what is the prefix for septillion?  
+	Answer: The prefix for septillion is yotta. (given by the PrefixesIntent)  
+User: Alexa, ask NIST metric, what’s the prefix for septillion?  
+	Answer: The prefix for septillion is yotta. (given by the PrefixesIntent)  
+User: Alexa, ask NIST metric, to give me the prefix for septillion?  
+	Answer: The prefix for septillion is yotta. (given by the PrefixesIntent)  
+User: Alexa, ask NIST metric, to tell me the prefix for septillion?  
+	Answer: The prefix for septillion is yotta. (given by the PrefixesIntent)
+
 User: Alexa, ask NIST metric, what is the definition of a meter.  
 	Answer: The meter is the SI unit of length and is defined as the length of the path traveled by light in vacuum during the time interval of 1/299 792 458 of a second. (given by the MetricDefinitionsIntent)  
 User: Alexa, ask NIST metric, what’s the definition of a meter.  
