@@ -3,7 +3,6 @@
    * [News and Information](https://github.com/GSA/AI-Assistant-Pilot/wiki/News-and-Information)
    * [Resources](https://github.com/GSA/AI-Assistant-Pilot/wiki/Resources)
    * [Roadmap](https://github.com/GSA/AI-Assistant-Pilot/wiki/Pilot-roadmap)
-   * [Problem Statement](https://github.com/GSA/AI-Assistant-Pilot/wiki/Problem-statement)
    * [Project Hypothesis](https://github.com/GSA/AI-Assistant-Pilot/wiki/Project-hypothesis)
 
 ## [Help](https://github.com/GSA/AI-Assistant-Pilot/wiki/What-you-can-do-to-help)
