@@ -7,7 +7,7 @@ Examples of our _utterances_ (or questions within the quiz) are as follows:
 How long is a football field?  
 	Answer: 90 meters  
 How thick is a dime?  
-	Answer: 1 millimeter 
+	Answer: 1 millimeter  
 What does the prefix yotta mean?  
 	Answer: The prefix yotta means septillion.  
 What is the temperature on the surface of the sun in Celsius?  
