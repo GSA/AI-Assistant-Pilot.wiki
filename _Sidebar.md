@@ -1,6 +1,7 @@
 ## [Home](https://github.com/GSA/AI-Assistant-Pilot/wiki)
    * [Status](https://github.com/GSA/AI-Assistant-Pilot/wiki/InterAgency-AI-Personal-Assistant-Rapid-Development-Pilot)
    * [News and Information](https://github.com/GSA/AI-Assistant-Pilot/wiki/News-and-Information)
+   * [FAQs](https://github.com/GSA/AI-Assistant-Pilot/wiki/FAQs)
    * [Resources](https://github.com/GSA/AI-Assistant-Pilot/wiki/Resources)
    * [Roadmap](https://github.com/GSA/AI-Assistant-Pilot/wiki/Pilot-roadmap)
    * [Project Hypothesis](https://github.com/GSA/AI-Assistant-Pilot/wiki/Project-hypothesis)
