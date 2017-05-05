@@ -2,6 +2,8 @@
 
 ## Current status
 
+New: Added an [FAQ page](https://github.com/GSA/AI-Assistant-Pilot/wiki/FAQs). If you're an approved collaborator in the wiki, go ahead and add questions (or answers) directly to the page. For everyone, feel free to submit an "Issue" which will be answered and added to the FAQs.
+
 New: Informed federal agencies that this phase of the pilot is now closed to new concepts (unless specifically pursued by participating organizations). Moving forward to develop and enhance the concepts submitted.
 
 New: Added Oracle Adaptive Intelligent Applications to the pilot. 
@@ -18,6 +20,7 @@ _If you have ideas or suggestions, please email to Justin Herman, Emerging Citiz
 * [Pilot roadmap](https://github.com/GSA/AI-Assistant-Pilot/wiki/Pilot-roadmap)
 * [Development Resources](https://github.com/GSA/AI-Assistant-Pilot/wiki/Resources)
 * [News and Information](https://github.com/GSA/AI-Assistant-Pilot/wiki/News-and-Information) (updated as-it-happens)
+* [FAQs](https://github.com/GSA/AI-Assistant-Pilot/wiki/FAQs)
 
 Welcome to GSA's Emerging Citizen Technology program's pilot for the effective, efficient and accountable introduction and benchmark of public service information integration into consumer-available AI Personal Assistants (IPAs) including Amazon Alexa, Google Assistant, Microsoft Cortana, Oracle Adaptive Intelligent Applications, and Facebook Messenger's chatbot service -- and in the process lay a strong foundation for opening our programs to self-service programs in the home, mobile devices, automobiles and further.  
  
