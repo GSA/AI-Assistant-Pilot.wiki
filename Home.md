@@ -20,7 +20,7 @@ _If you have ideas or suggestions, please email to Justin Herman, Emerging Citiz
 * [News and Information](https://github.com/GSA/AI-Assistant-Pilot/wiki/News-and-Information) (updated as-it-happens)
 * [FAQs](https://github.com/GSA/AI-Assistant-Pilot/wiki/FAQs)
 
-Welcome to GSA's Emerging Citizen Technology program's pilot for the effective, efficient and accountable introduction and benchmark of public service information integration into consumer-available AI Personal Assistants (IPAs) including Amazon Alexa, Google Assistant, Microsoft Cortana and Facebook Messenger's chatbot service -- and in the process lay a strong foundation for opening our programs to self-service programs in the home, mobile devices, automobiles and further.  
+Welcome to GSA's Emerging Citizen Technology program's pilot for the effective, efficient and accountable introduction and benchmark of public service information integration into consumer-available AI Personal Assistants (IPAs) including Amazon Alexa, Google Assistant, Microsoft Cortana, Oracle Adaptive Intelligence Applications and Facebook Messenger's chatbot service -- and in the process lay a strong foundation for opening our programs to self-service programs in the home, mobile devices, automobiles and further.  
  
 This pilot will require rapid development and will result in public service concepts reviewed by the platforms of your choosing, as well as the creation of a new field of shared resources and recommendations that any organization can use to deliver our program data into these emerging services. 
 
