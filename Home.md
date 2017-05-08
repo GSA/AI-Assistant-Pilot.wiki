@@ -6,8 +6,6 @@ New: Added an [FAQ page](https://github.com/GSA/AI-Assistant-Pilot/wiki/FAQs). I
 
 New: Informed federal agencies that this phase of the pilot is now closed to new concepts (unless specifically pursued by participating organizations). Moving forward to develop and enhance the concepts submitted.
 
-New: Added Oracle Adaptive Intelligent Applications to the pilot. 
-
 New: Opened registration for "[Hackathon: Federal AI Personal Assistant Pilot](https://www.digitalgov.gov/event/hackathon-u-s-federal-ai-virtual-assistant-pilot/)" for public and private sector participation both in-person and remote. Agencies will continue to refine and develop their concepts in advance of the hackathon, completing as much work as possible. 
 
 _This Wiki is in development -- as of Friday, May 5, content is still in the process of updating due to overwhelming interest from both the public and private sectors, and the fact that this is the first open source project for many of the participants. Which is a great challenge to have. We are currently processing concepts and ideas from Federal agencies and public services, and will post them to this Wiki._
@@ -22,7 +20,7 @@ _If you have ideas or suggestions, please email to Justin Herman, Emerging Citiz
 * [News and Information](https://github.com/GSA/AI-Assistant-Pilot/wiki/News-and-Information) (updated as-it-happens)
 * [FAQs](https://github.com/GSA/AI-Assistant-Pilot/wiki/FAQs)
 
-Welcome to GSA's Emerging Citizen Technology program's pilot for the effective, efficient and accountable introduction and benchmark of public service information integration into consumer-available AI Personal Assistants (IPAs) including Amazon Alexa, Google Assistant, Microsoft Cortana, Oracle Adaptive Intelligent Applications, and Facebook Messenger's chatbot service -- and in the process lay a strong foundation for opening our programs to self-service programs in the home, mobile devices, automobiles and further.  
+Welcome to GSA's Emerging Citizen Technology program's pilot for the effective, efficient and accountable introduction and benchmark of public service information integration into consumer-available AI Personal Assistants (IPAs) including Amazon Alexa, Google Assistant, Microsoft Cortana and Facebook Messenger's chatbot service -- and in the process lay a strong foundation for opening our programs to self-service programs in the home, mobile devices, automobiles and further.  
  
 This pilot will require rapid development and will result in public service concepts reviewed by the platforms of your choosing, as well as the creation of a new field of shared resources and recommendations that any organization can use to deliver our program data into these emerging services. 
 
