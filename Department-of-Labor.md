@@ -10,8 +10,12 @@
 ***
 
 DOL <3 APIs:
+* http://developer.dol.gov/
 * https://www.careeronestop.org/Developers/WebAPI/web-api.aspx
 * https://www.bls.gov/developers/
+* https://www.onetcenter.org/dev_web.html 
+* https://services.onetcenter.org/ 
+* https://www.careeronestop.org/developers/linktous/link-to-us.aspx
 
 ***
 
