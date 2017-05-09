@@ -22,7 +22,6 @@
    * [HUD](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Housing-and-Urban-Development)
    * [DOL](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Labor)
    * [DOT](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Transportation)
-   * [FBI](https://github.com/GSA/AI-Assistant-Pilot/wiki/Federal-Bureau-of-Investigation)
    * [DoEd](https://github.com/GSA/AI-Assistant-Pilot/wiki/Federal-Student-Aid)
    * [IRS](https://github.com/GSA/AI-Assistant-Pilot/wiki/Internal-Revenue-Service)
    * [Law Library of Congress](https://github.com/GSA/AI-Assistant-Pilot/wiki/Law-Library-of-Congress)
