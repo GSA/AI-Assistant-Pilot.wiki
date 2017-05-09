@@ -1,5 +1,4 @@
 ## Vision
-***
 
 
 The Forest Service (FS) will communicate FS alerts, events, and news as well as additional authoritative information about campgrounds, trails, recreation areas and visitor centers via AI Personal Assistants in order to better serve our visitors.
@@ -15,7 +14,6 @@ Sample questions that digital assistants could answer using existing data includ
 * What are the trail conditions for [? Trail] on the [?] National Forest?
 
 ## Resources
-***
 
 The Forest Service has an API and documentation live and accessible at [http://usda.github.io/RIDB/](http://usda.github.io/RIDB/).
 
