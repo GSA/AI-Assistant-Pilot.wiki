@@ -1,4 +1,3 @@
-Update 05/05/17:
 We're going to create our Alexa skill as a Metric Quiz! We hope that the skill will be able to be used by teachers and students who are learning (or interested in) the metric system. Our metric webpages are the most viewed pages in all of the Physical Measurement Laboratory (PML) webpages and specifically the ones that have definitions and trivia type items.
 
 Our _invocation name_: n.i.s.t. metric (skill names are not allowed to have just acronyms as their name)
