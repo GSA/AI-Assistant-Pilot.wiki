@@ -18,24 +18,50 @@ So that: **the Public can interact with my existing public API through new chann
 The following pilot concepts include existing APIs that need to be exposed through this project:
 
 [AIDS.gov](https://github.com/GSA/AI-Assistant-Pilot/wiki/AIDS.gov)
+- https://locator.hiv.gov/data-how-to.html
 
 [HUD](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Housing-and-Urban-Development)
+- numerous APIs available via the website egis.hud.gov
 
 [DOL](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Labor)
+- http://developer.dol.gov/
+- https://www.careeronestop.org/Developers/WebAPI/web-api.aspx
+- https://www.bls.gov/developers/
+- https://www.onetcenter.org/dev_web.html
+- https://services.onetcenter.org/
+- https://www.careeronestop.org/developers/linktous/link-to-us.aspx
 
 [DOT](https://github.com/GSA/AI-Assistant-Pilot/wiki/Department-of-Transportation)
+- https://one.nhtsa.gov/webapi/Default.aspx?Recalls/API/83
+- https://www.cpsc.gov/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information
+- https://open.fda.gov/api/status/ 
 
 [Library of Medicine](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine---MedlinePlus)
+- MedlinePlus offers developers programmatic access to data/content via XML
 
 [NPS](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Park-Service)
+- https://developer.nps.gov/api/index.htm
 
 [NOAA](https://github.com/GSA/AI-Assistant-Pilot/wiki/NOAA)
+- https://forecast-v3.weather.gov/documentation
 
 [Recreation.gov](https://github.com/GSA/AI-Assistant-Pilot/wiki/Recreation.gov)
+- http://usda.github.io/RIDB/
 
 [DoS](https://github.com/GSA/AI-Assistant-Pilot/wiki/State-Department-Bureau-of-Consular-Affairs)
+- https://cadataapi.state.gov
+- https://cadatacatalog.state.gov/dataset
+- https://catalog.data.gov/dataset?q=&sort=metadata_modified+desc&publisher=U.S.+Department+of+State&ext_location=&ext_bbox=&ext_prev_extent=-142.03125%2C8.754794702435605%2C-59.0625%2C61.77312286453148
 
 [USAGov](https://github.com/GSA/AI-Assistant-Pilot/wiki/USAGov)
+- https://platform-api.usa.gov/
+- https://github.com/usagov/USAGov-Platform-API-Documentation/wiki
 
 ## Technical Links for Each AI Personal Assistant
 (In this section, technical POCs for the AI Personal Assistants can share the best technical links related to this use case.)
+
+### AI Personal Assistant #1
+- link to reference docs
+
+### AI Personal Assistant #2
+- link to reference docs
