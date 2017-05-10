@@ -56,7 +56,7 @@ The following pilot concepts include existing APIs that need to be exposed throu
 - https://platform-api.usa.gov/
 - https://github.com/usagov/USAGov-Platform-API-Documentation/wiki
 
-## Technical Links for Each AI Personal Assistant
+## API-Related Technical Links for Each AI Personal Assistant
 (In this section, technical POCs for the AI Personal Assistants can share the best technical links related to this use case.)
 
 ### AI Personal Assistant #1
