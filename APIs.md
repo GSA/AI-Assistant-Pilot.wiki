@@ -11,10 +11,10 @@ So that: **the Public can interact with my existing public API through new chann
 
 ## Questions and Answers
 - Q: What is the quickest path to expose an existing REST API on each AI Personal Assistant?
-- A:
+  - A:
 
 - Q: Are there technical limitations on the type of API that can be exposed on each AI Personal Assistant? (e.g. REST, SOAP/XML)
-- A:
+  - A:
 
 ## List of APIs in Pilot
 The following pilot concepts include existing APIs that need to be exposed through this project:
