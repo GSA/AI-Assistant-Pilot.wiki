@@ -5,6 +5,7 @@
    * [Resources](https://github.com/GSA/AI-Assistant-Pilot/wiki/Resources)
    * [Roadmap](https://github.com/GSA/AI-Assistant-Pilot/wiki/Pilot-roadmap)
    * [Project Hypothesis](https://github.com/GSA/AI-Assistant-Pilot/wiki/Project-hypothesis)
+   * [APIs](https://github.com/GSA/AI-Assistant-Pilot/wiki/APIs)
 
 ## [Help](https://github.com/GSA/AI-Assistant-Pilot/wiki/What-you-can-do-to-help)
    * ToDo: Fill out Concept Pages for: DHS, FBI, TSA, USPS
