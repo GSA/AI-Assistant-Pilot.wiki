@@ -38,8 +38,9 @@ The following pilot concepts include existing APIs that need to be exposed throu
 - https://www.cpsc.gov/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information
 - https://open.fda.gov/api/status/ 
 
-[Library of Medicine](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine---MedlinePlus)
-- MedlinePlus offers developers programmatic access to data/content via XML
+[National Library of Medicine](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine---MedlinePlus)
+- https://medlineplus.gov/connect/service.html
+- https://medlineplus.gov/webservices.html
 
 [NPS](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Park-Service)
 - https://developer.nps.gov/api/index.htm
