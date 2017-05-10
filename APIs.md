@@ -10,7 +10,10 @@ I want to: **make my APIs available through AI Personal Assistants**
 So that: **the Public can interact with my existing public API through new channels**
 
 ## Questions and Answers
-- Q: What is the quickest path to expose an existing REST API on each API Personal Assistant?
+- Q: What is the quickest path to expose an existing REST API on each AI Personal Assistant?
+- A:
+
+- Q: Are there technical limitations on the type of API that can be exposed on each AI Personal Assistant? (e.g. REST, SOAP/XML)
 - A:
 
 ## List of APIs in Pilot
@@ -64,3 +67,8 @@ The following pilot concepts include existing APIs that need to be exposed throu
 
 ### AI Personal Assistant #2
 - link to reference docs
+
+## API Design Recommendations for use with AI Personal Assistants
+(These recommendations can be included or referenced in agency API standards or design guidelines).
+- recommendation 1
+- recommendation 2
