@@ -7,7 +7,9 @@
 # Product strategy
 In the works.
 # Identification of supporting public data sets/APIs
-Developer information, including APIs - [https://medlineplus.gov/fordevelopers.html](https://medlineplus.gov/fordevelopers.html)
+- https://medlineplus.gov/connect/service.html
+- https://medlineplus.gov/webservices.html
+- https://medlineplus.gov/fordevelopers.html
 # Team Members
 * [Raymond Bryson](mailto:raymond.bryson@nih.gov), [@abcdefg-HI](https://github.com/abcdefg-hi) on Github
 * [Katherine Masterton](mailto:katherine.masterton@nih.gov)
