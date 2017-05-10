@@ -2,13 +2,13 @@
 
 ## Current status
 
+New: Added [APIs page](https://github.com/GSA/AI-Assistant-Pilot/wiki/APIs) to make this use case prominent and get assistance from technical POCs for the API personal assistance. This is a very common use case of the pilot agency concepts.
+
 New: Added an [FAQ page](https://github.com/GSA/AI-Assistant-Pilot/wiki/FAQs). If you're an approved collaborator in the wiki, go ahead and add questions (or answers) directly to the page. For everyone, feel free to submit an "Issue" which will be answered and added to the FAQs.
 
 New: Informed federal agencies that this phase of the pilot is now closed to new concepts (unless specifically pursued by participating organizations). Moving forward to develop and enhance the concepts submitted.
 
 New: Opened registration for "[Hackathon: Federal AI Personal Assistant Pilot](https://www.digitalgov.gov/event/hackathon-u-s-federal-ai-virtual-assistant-pilot/)" for public and private sector participation both in-person and remote. Agencies will continue to refine and develop their concepts in advance of the hackathon, completing as much work as possible. 
-
-New: Added [APIs page](https://github.com/GSA/AI-Assistant-Pilot/wiki/APIs) to make this use case prominent and get assistance from technical POCs for the API personal assistance. This is a very common use case of the pilot agency concepts.
 
 _This Wiki is in development -- as of Monday, May 8, content is still in the process of updating due to overwhelming interest from both the public and private sectors, and the fact that this is the first open source project for many of the participants. Which is a great challenge to have. We are currently processing concepts and ideas from Federal agencies and public services, and will post them to this Wiki._
 
