@@ -4,3 +4,7 @@ Team:
 
 Dustin Hogenson - dustin.e.hogenson@hud.gov
 Randall Webb - Randall.webb@hud.gov
+Effie Russell - Effie.l.russell@hud.gov
+Timothy Smyth - timothy.smyth@hud.gov
+Jerrold Mayer - Jerrold.h.mayer@hud.gov
+
