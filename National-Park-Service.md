@@ -20,6 +20,9 @@ API resources include:
 * **Parks** - Park basics data includes location, contact, operating hours, and entrance fee/pass information for each national park. At least five photos of each park are also available.
 * **Visitor Centers** - Visitor center data includes location, contact, and operating hours information for visitor centers and other visitor contact facilities in national parks At least one visitor center is listed for each park; some parks with multiple visitor centers may include information about more than one.
 
+## Platforms
+The National Park Service is sincerely interested in making its data available through all of the platforms currently a part of this pilot project (including but not limited to Amazon Alexa, Facebook Messenger, Google Assistant, and Microsoft Cortana). For this reason, the possibility of a middleware solution that might act as an abstraction layer between our data and these services is most interesting. Should resources limit what is possible to accomplish through the pilot project, we would only limit our scope after consulting with all platform representatives.
+
 ## Team
 * Ken Handwerger (ken_handwerger@nps.gov)
 * Matt Poyner (matt_poyner@nps.gov)
