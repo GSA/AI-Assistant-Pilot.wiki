@@ -21,3 +21,5 @@ DOL <3 APIs:
 
 
 _**Team Labor** is powered by the U.S.D.O.L. [Innovation Council](mailto:innovation@dol.gov), hard work, a commitment to improve things, and a healthy dose of coffee._
+
+Fork us on [GitHub](https://github.com/USDepartmentofLabor/Intelligent-Personal-Assistants/)!
