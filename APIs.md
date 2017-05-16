@@ -5,7 +5,7 @@ Several of the pilot concepts involve using AI Personal Assistants to interact w
 ## Representative User Story
 As: **an API owner**
 
-I want to: **make my APIs available through AI Personal Assistants**
+I want to: **make my _existing_ APIs available through AI Personal Assistants**
 
 So that: **the Public can interact with my existing public API through new channels**
 
