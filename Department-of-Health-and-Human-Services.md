@@ -6,9 +6,9 @@ Q: “Alexa, I want to quit smoking.”
 Q: "Alexa, I feel like smoking right now."
 
 2. **Healthy Baby** – Answers questions about pregnancy, child birth and beyond, timed to the stage of pregnancy or the baby’s date of birth
-_Examples:_
-Q: “Alexa, ask Healthy Baby what are tips for burping a baby.”
-Q: “Alexa, ask Healthy Baby for the nearest vaccination clinic near me.”
+_Examples:_  
+Q: “Alexa, ask Healthy Baby is it normal for my baby to sleep so long?.” 
+Q: “Alexa, ask Healthy Baby what vaccines does my 2 month-old baby need.”
 
 3. **Food Safety** – Provide answers to questions like what temperature should my turkey be? Are my leftovers still safe to eat?, etc.
 _Example:_
