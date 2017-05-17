@@ -1,5 +1,7 @@
 Robert Brammer, rbram@loc.gov, is representing the Law Library of Congress on this project. We would like to respond to frequently asked reference questions through the use of an IPA and we have a significant number of scripts that can be used as a data source to respond to frequently asked reference questions and a large number of web based resources that can be embedded in those scripts. Here are some sample questions and answers. 
 
+Because I need the user to be able to frequently interact with a screen, and not just voice commands, I am going to work with Facebook Messenger.
+
 0. Welcome message. 
 Hello. The Law Library of Congress can help you find legal information. Please note that we cannot provide you with legal advice. 
 
