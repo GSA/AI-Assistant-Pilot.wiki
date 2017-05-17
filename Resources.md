@@ -21,7 +21,7 @@ Space for Development Resources and Information:
 
 
 ### Microsoft Cortana & Bot Framework
-- Microsoft Bot Framework : https://dev.botframework.com
+- [Microsoft Bot Framework](https://dev.botframework.com)
 - [Presenter Bot Channel 9](http://aka.ms/PresenterBot)
 - [Cognitive Services](https://azure.microsoft.com/en-us/services/cognitive-services)
 - [Cortana Dev Center](https://developer.microsoft.com/en-us/cortana)
