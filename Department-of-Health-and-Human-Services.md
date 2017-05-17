@@ -1,9 +1,11 @@
-HHS has presented four business cases:
+HHS is working on several business cases:
 
 1. **Smokefree** - program that gives 24/7 encouragement, advice and encouragement for becoming smokefree and being healthier  
 _Example:_  
 Q: “Alexa, I want to quit smoking.”  
-Q: "Alexa, I feel like smoking right now."
+Q: "Alexa, I feel like smoking right now."  
+POC: [Coqui Aspiazu](mailto:maria.aspiazu@hhs.gov) 
+
 
 2. **Food Safety** – Provide answers to questions like what temperature should my turkey be? Are my leftovers still safe to eat?, etc.  
 _Example:_  
