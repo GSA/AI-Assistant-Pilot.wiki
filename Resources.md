@@ -22,17 +22,10 @@ Space for Development Resources and Information:
 
 ### Microsoft Cortana & Bot Framework
 - [Microsoft Bot Framework](https://dev.botframework.com)
+- [Create your first bot](https://azure.microsoft.com/services/bot-service)
 - [Presenter Bot Channel 9](http://aka.ms/PresenterBot)
 - [Cognitive Services](https://azure.microsoft.com/en-us/services/cognitive-services)
 - [Cortana Dev Center](https://developer.microsoft.com/en-us/cortana)
-- [Cortana Code Samples](https://github.com/microsoft/cortana-samples)
-- [Cortana Skills Kit](https://docs.microsoft.com/en-us/cortana/getstarted)
-- [Cortana Voice Commands](https://docs.microsoft.com/en-us/cortana/vcd)
-- [Cortana and Structured Data Markup](https://docs.microsoft.com/en-us/cortana/structured-data-markup)
-- [Create your first bot](https://azure.microsoft.com/services/bot-service)
-- [Microsoft Bot Framework](https://dev.botframework.com)
-- [Presenter Bot Channel 9](http://aka.ms/PresenterBot)
-
 
 
 ***
