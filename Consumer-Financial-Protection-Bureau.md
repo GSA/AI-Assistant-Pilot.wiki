@@ -34,6 +34,14 @@ Q: "How many of those complaints were resolved?"
 
 Q: "Ask CFPB the status of my complaint"
 
+Q: "Ask CFPB to read my company response to my complaint" 
+
 Q: "Ask CFPB how I submit a complaint"
 
 Q: "I'd like to submit a compliant to CFPB"
+
+## Other ideas:
+Using our education pedagogy for children and families in which we offer resource, tips and tricks:
+https://www.consumerfinance.gov/educational-resources/money-as-you-grow/
+
+Or general info provided in [enforcement actions](https://www.consumerfinance.gov/about-us/newsroom/?form-id=0&filter0_title=&filter0_categories=press-release&filter0_topics=enforcement&filter0_from_date=&filter0_to_date=)
