@@ -3,6 +3,7 @@ HHS has presented four business cases:
 1. **Smokefree** - program that gives 24/7 encouragement, advice and encouragement for becoming smokefree and being healthier
 _Example:_
 Q: “Alexa, I want to quit smoking.”
+Q: "Alexa, I feel like smoking right now."
 
 2. **Healthy Baby** – Answers questions about pregnancy, child birth and beyond, timed to the stage of pregnancy or the baby’s date of birth
 _Examples:_
