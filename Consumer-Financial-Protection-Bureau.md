@@ -6,17 +6,17 @@ We currently provide services for people to search for answers to financial ques
 
 **Examples of questions:**
 
-Q: “Alexa, ask CFPB if I should respond to a debt collector” 
+Q: “Ask CFPB if I should respond to a debt collector” 
 
-Q: “Alexa, ask CFPB what a Perkins Loan is”
+Q: “Ask CFPB what a Perkins Loan is”
 
-Q: “Alexa, ask CFPB if I should chose a federal or private student loan”
+Q: “Ask CFPB if I should chose a federal or private student loan”
 
-Q: “Alexa, ask CFPB what a balloon loan is” 
+Q: “Ask CFPB what a balloon loan is” 
 
-Q: “Alexa, ask CFPB what costs will I have to pay as part of taking out a mortgage loan”
+Q: “Ask CFPB what costs will I have to pay as part of taking out a mortgage loan”
 
-Q: “Alexa, ask CFPB what my 6 and 8 year old children should know about money at that age, and what I can I do to help”
+Q: “Ask CFPB what my 6 and 8 year old children should know about money at that age, and what I can I do to help”
 
 ### The Ask CFPB API can be accessed at: 
 https://www.consumerfinance.gov/askcfpb/api/search
