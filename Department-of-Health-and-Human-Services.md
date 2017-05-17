@@ -16,6 +16,10 @@ POC: [Stephanie Hill](mailto:stephanie.hill@hhs.gov)
 
 4. **[AIDS.gov](https://github.com/GSA/AI-Assistant-Pilot/wiki/AIDS.gov)**
 
+5. **[HHS Office of the National Coordinator of Health IT](https://github.com/GSA/AI-Assistant-Pilot/wiki/HHS-Office-of-the-National-Coordinator-of-Health-IT)**
+
+6. **[National Cancer Institute](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Cancer-Institute)**
+
 Please contact [Coqui Aspiazu](mailto:maria.aspiazu@hhs.gov) if you want to be part of team HHS. 
 
 
