@@ -15,6 +15,8 @@ _Example:_
 Q: “Alexa, ask MedlinePlus what are symptoms of zika virus.”  
 [The MedlinePlus wiki page on Github.](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine---MedlinePlus)  
 
+4. **[AIDS.gov](https://github.com/GSA/AI-Assistant-Pilot/wiki/AIDS.gov)**
+
 Please contact [Coqui Aspiazu](mailto:maria.aspiazu@hhs.gov) if you want to be part of team HHS. 
 
 
