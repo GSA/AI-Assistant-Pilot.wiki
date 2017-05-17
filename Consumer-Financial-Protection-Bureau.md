@@ -17,3 +17,7 @@ Q: “Alexa, ask CFPB what a balloon loan is”
 Q: “Alexa, ask CFPB what costs will I have to pay as part of taking out a mortgage loan”
 
 Q: “Alexa, ask CFPB what my 6 and 8 year old children should know about money at that age, and what I can I do to help”
+
+### The Ask CFPB API can be accessed at: 
+https://www.consumerfinance.gov/askcfpb/api/search
+
