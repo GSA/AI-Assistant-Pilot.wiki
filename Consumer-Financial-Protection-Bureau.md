@@ -21,3 +21,4 @@ Q: “Alexa, ask CFPB what my 6 and 8 year old children should know about money 
 ### The Ask CFPB API can be accessed at: 
 https://www.consumerfinance.gov/askcfpb/api/search
 
+### An example of the data can be viewed here:
