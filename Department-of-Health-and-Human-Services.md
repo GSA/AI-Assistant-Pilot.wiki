@@ -10,10 +10,7 @@ _Example:_
 Q: “Alexa, ask Food Safety if raw chicken refrigerated for 3 days is safe to eat.”  
 POC: [Stephanie Hill](mailto:stephanie.hill@hhs.gov) 
 
-3. **MedlinePlus** - Trusted health information about symptoms, causes, treatment and prevention for over 1,000 diseases, illnesses, health conditions and wellness issues  
-_Example:_  
-Q: “Alexa, ask MedlinePlus what are symptoms of zika virus.”  
-[The MedlinePlus wiki page on Github.](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine---MedlinePlus)  
+3. **[MedlinePlus](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine---MedlinePlus)** 
 
 4. **[AIDS.gov](https://github.com/GSA/AI-Assistant-Pilot/wiki/AIDS.gov)**
 
