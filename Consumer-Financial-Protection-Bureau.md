@@ -24,6 +24,7 @@ https://www.consumerfinance.gov/askcfpb/api/search
 ## Consumer Complaints
 We also have a database of consumer complaints:
 https://www.consumerfinance.gov/data-research/consumer-complaints/#download-the-data
+API: https://cfpb.github.io/api/ccdb/
 
 Q: "Ask CFPB how many people have had an issue with ______ company"
 
@@ -45,3 +46,7 @@ Using our education pedagogy for children and families in which we offer resourc
 https://www.consumerfinance.gov/educational-resources/money-as-you-grow/
 
 Or general info provided in [enforcement actions](https://www.consumerfinance.gov/about-us/newsroom/?form-id=0&filter0_title=&filter0_categories=press-release&filter0_topics=enforcement&filter0_from_date=&filter0_to_date=)
+
+Home Mortgage Disclosure Act: HMDA requires many financial institutions to maintain, report, and publicly disclose information about mortgages. HMDA is important because it helps show whether lenders are serving the housing needs of their communities and sheds light on lending patterns that could be discriminatory.
+API: https://www.consumerfinance.gov/data-research/hmda/api
+
