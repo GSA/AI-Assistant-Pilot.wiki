@@ -1,6 +1,6 @@
 HHS is working on several business cases:
 
-1. **Smokefree** - program that gives 24/7 encouragement, advice and encouragement for becoming smokefree and being healthier  
+1. **Smokefree** - program that gives 24/7 advice and encouragement for becoming smokefree and being healthier  
 _Example:_  
 Q: “Alexa, I want to quit smoking.”  
 Q: "Alexa, I feel like smoking right now."  
