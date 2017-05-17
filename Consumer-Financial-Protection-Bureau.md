@@ -21,4 +21,19 @@ Q: “Alexa, ask CFPB what my 6 and 8 year old children should know about money 
 ### The Ask CFPB API can be accessed at: 
 https://www.consumerfinance.gov/askcfpb/api/search
 
-### An example of the data can be viewed here:
+## Consumer Complaints
+We also have a database of consumer complaints:
+https://www.consumerfinance.gov/data-research/consumer-complaints/#download-the-data
+
+Q: "Ask CFPB how many people have had an issue with ______ company"
+
+Q: "Ask CFPB how many types of _____ complaints they received this year"
+Q: "How many of those complaints were resolved?" 
+
+### Also, there may be use cases for the complaints process:
+
+Q: "Ask CFPB the status of my complaint"
+
+Q: "Ask CFPB how I submit a complaint"
+
+Q: "I'd like to submit a compliant to CFPB"
