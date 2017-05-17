@@ -12,7 +12,7 @@ _Example:_
 Q: “Alexa, ask Food Safety if raw chicken refrigerated for 3 days is safe to eat.”  
 POC: [Stephanie Hill](mailto:stephanie.hill@hhs.gov) 
 
-3. **[MedlinePlus](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine---MedlinePlus)** 
+3. **[National Library of Medicine MedlinePlus](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine---MedlinePlus)** 
 
 4. **[AIDS.gov](https://github.com/GSA/AI-Assistant-Pilot/wiki/AIDS.gov)**
 
