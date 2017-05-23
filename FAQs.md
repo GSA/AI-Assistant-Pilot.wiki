@@ -9,4 +9,6 @@ Part of the pilot process is roadmapping a new resource for what privacy, securi
 Proofs of concept that can be evaluated and submitted for possible creation by individual services. There is no fast deadlines, this will take as long as it takes, but participating agencies already joined the pilot with the expectation that their participation was supported internally. 
 
 
+**Q.  What's next?  When do we hack again?  What's our goal for round #2?**  
+
 
