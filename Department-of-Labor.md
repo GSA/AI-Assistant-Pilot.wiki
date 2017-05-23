@@ -2,6 +2,17 @@
 
 ***
 
+Hack-a-thon: **Done.**  
+Functional Alexa Prototype: **Built!**  
+Cooler Alexa Prototype: **Built!!**  
+Chat-bot Demo:  **Built!!!**  
+  
+_What's next? _ 
+
+Follow and fork our [GitHub](https://github.com/USDepartmentofLabor/Intelligent-Personal-Assistants/) to find out :+1: 
+
+***
+
 * Alexa, ask Labor where I can find a job.
 * Ok Google, what kind of jobs are in demand in my area.
 * Hey Cortana, what kind of training do I need to be an app developer?
@@ -21,5 +32,3 @@ DOL <3 APIs:
 
 
 _**Team Labor** is powered by the U.S.D.O.L. [Innovation Council](mailto:innovation@dol.gov), hard work, a commitment to improve things, and a healthy dose of coffee._
-
-Fork us on [GitHub](https://github.com/USDepartmentofLabor/Intelligent-Personal-Assistants/)!
