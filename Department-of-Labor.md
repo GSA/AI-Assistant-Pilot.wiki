@@ -7,7 +7,7 @@ Functional Alexa Prototype: **Built!**
 Cooler Alexa Prototype: **Built!!**  
 Chat-bot Demo:  **Built!!!**  
   
-_What's next? _ 
+_What's next?_ 
 
 Follow and fork our [GitHub](https://github.com/USDepartmentofLabor/Intelligent-Personal-Assistants/) to find out :+1: 
 
