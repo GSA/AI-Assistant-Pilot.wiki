@@ -10,8 +10,6 @@ New: Added an [FAQ page](https://github.com/GSA/AI-Assistant-Pilot/wiki/FAQs). I
 
 New: Informed federal agencies that this phase of the pilot is now closed to new concepts (unless specifically pursued by participating organizations). Moving forward to develop and enhance the concepts submitted.
 
-New: Opened registration for "[Hackathon: Federal AI Personal Assistant Pilot](https://www.digitalgov.gov/event/hackathon-u-s-federal-ai-virtual-assistant-pilot/)" for public and private sector participation both in-person and remote. Agencies will continue to refine and develop their concepts in advance of the hackathon, completing as much work as possible. 
-
 _If you have ideas or suggestions, please email to Justin Herman, Emerging Citizen Technology program lead, at justin.herman@gsa.gov. If you would like to be added to the wiki as a collaborator please email Justin with your Github user name and organization._
 
 ## Key documents
