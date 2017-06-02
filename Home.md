@@ -2,6 +2,8 @@
 
 ## Current status
 
+**Due to the significant outcomes and dedication of efforts from both agencies and U.S. businesses in support of this pilot, we are processing next steps which will be shared next week on Tuesday June 6 during the AI for Citizen Services Community forum, including an analysis of experiences from agencies, development of a new roadmap and resources, as well as a follow-on public showcase of lessons learned and outcomes. Thank you to all of you who have participated -- let's wrap this up and move to the next iteration. **
+
 New: Added [APIs page](https://github.com/GSA/AI-Assistant-Pilot/wiki/APIs) to make this use case prominent and get assistance from technical POCs for the API personal assistance. This is a very common use case of the pilot agency concepts.
 
 New: Added an [FAQ page](https://github.com/GSA/AI-Assistant-Pilot/wiki/FAQs). If you're an approved collaborator in the wiki, go ahead and add questions (or answers) directly to the page. For everyone, feel free to submit an "Issue" which will be answered and added to the FAQs.
