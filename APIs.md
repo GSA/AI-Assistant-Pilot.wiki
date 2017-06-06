@@ -2,6 +2,10 @@ This page contains information related to using _**existing**_ agency APIs with 
 
 Several of the pilot concepts involve using AI Personal Assistants to interact with existing agency Application Programming Interfaces (APIs). This makes "wrapping" an existing API with the AI Personal Assistant one of the critical use cases for the pilot, and useful to have a specific page on it for ease of access during the pilot. (_Yes we are aware that "APIs through IPAs" is going to be confusing!_)
 
+## Info Learned at 5/17/2017 Pilot Workshop:
+* thing 1
+* thing 2
+
 ## Representative User Story
 As: **an API owner**
 
