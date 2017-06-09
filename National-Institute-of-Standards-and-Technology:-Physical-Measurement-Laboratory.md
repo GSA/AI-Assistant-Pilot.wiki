@@ -1,3 +1,5 @@
+Update 6/9/17: I've got my skill working in the developer portal! It's so cool to hear it read out my text and questions. Now I'm just trying to figure out how to test it with a real Alexa. I want to be able to take the quiz like a user before I publish it.
+---
 We're going to create our Alexa skill as a Metric Quiz! We hope that the skill will be able to be used by teachers and students who are learning (or interested in) the metric system. Our metric webpages are the most viewed pages in all of the Physical Measurement Laboratory (PML) webpages and specifically the ones that have definitions and trivia type items.
 
 We plan to follow this tutorial - https://developer.amazon.com/blogs/post/TxDJWS16KUPVKO/New-Alexa-Skills-Kit-Template:-Build-a-Trivia-Skill-in-under-an-Hour
