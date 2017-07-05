@@ -21,11 +21,38 @@ API resources include:
 * **Visitor Centers** - Visitor center data includes location, contact, and operating hours information for visitor centers and other visitor contact facilities in national parks At least one visitor center is listed for each park; some parks with multiple visitor centers may include information about more than one.
 
 ## Platforms
-The National Park Service is sincerely interested in making its data available through [all of the platforms](https://github.com/GSA/AI-Assistant-Pilot/wiki/Resources) currently a part of this pilot project (including, but not limited to, Amazon Alexa, Facebook Messenger, Google Assistant, and Microsoft Cortana). For this reason, the possibility of a middleware solution that might act as an abstraction layer between our data and these services is most interesting. Should resources limit what is possible to accomplish through the pilot project, we would only limit our scope after consulting with all platform representatives.
+The National Park Service is sincerely interested in making its data available through [all of the platforms](https://github.com/GSA/AI-Assistant-Pilot/wiki/Resources) currently a part of this pilot project (including, but not limited to, Amazon Alexa, Facebook Messenger, Google Assistant, and Microsoft Cortana). For this reason, the possibility of a middleware solution that might act as an abstraction layer between our data and these services is most interesting. However, as a first foray into this field, the NPS team has decided to develop a couple of products for the Amazon Alexa platform.
+
+## Products
+Amazon's Alexa currently allows for custom skills, smart home skills, flash briefing skills, and video skills. The NPS team developed several flash briefings as well as a custom skill.
+
+### NPS Ranger Custom Skill
+The NPS Ranger Alexa skill uses NPS API data to allow a user to ask for a variety of information about national parks including:
+* Alerts for any National Park Service site
+* Contact information for any National Park Service site
+* Description of any National Park Service site
+* Directions to any National Park Service site
+* Events for any National Park Service site
+* News for any National Park Service site
+* Trivia for any National Park Service site
+* Random NPS trivia
+* List of National Park Service sites in any U.S. state
+
+Sample code for this custom skill is available. (Python code resides in this nps-alexa-skill repo.)[https://github.com/tmedgar/nps-alexa-skill] (ColdFusion code available in this NPS-Digital-Assistant-CF repo.) [https://github.com/stephen-condon/NPS-Digital-Assistant-CF]
+
+### Flash Briefing
+Working code has been developed that calls the National Park Service (NPS) API, consumes data for a park, and outputs that data in JSON that is properly formatted for use by a variety of Alexa flash briefings. Examples include:
+* NPS News - Flash briefing in which the five newest news items from across all sites of the National Park Service are pulled from the NPS API.
+* Park Alert - Flash briefing in which all active alerts for a specific national park site are returned. The same code works for all NPS sites as parks are selected by passing in a single URL variable (e.g., ?park=acad).
+* Park News (last five) - Flash briefing in which the five most recent news releases for a specific national park site are returned. The same code works for all NPS sites as parks are selected by passing in a single URL variable (e.g., ?park=acad).
+* Park News (last month) - Flash briefing in which all news releases no more than four weeks old are returned for a specific national park site. The same code works for all NPS sites as parks are selected by passing in a single URL variable (e.g., ?park=acad).
+
+Sample code for these flash briefings is available. (PHP code resides in the nps-flash-briefings repo.)[https://github.com/tmedgar/nps-flash-briefings] ColdFusion code available upon request.
 
 ## Team
 * Ken Handwerger (ken_handwerger@nps.gov)
 * Matt Poyner (matt_poyner@nps.gov)
 * Mike Tangorre (michael_tangorre@contractor.nps.gov)
+* Stephen Condon (stephen_condon@contractor.nps.gov)
 * Todd M. Edgar (todd_edgar@nps.gov)
 * Trevor Cole (trevor_cole@nps.gov)
