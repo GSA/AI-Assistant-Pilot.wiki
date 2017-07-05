@@ -24,7 +24,7 @@ API resources include:
 The National Park Service is sincerely interested in making its data available through [all of the platforms](https://github.com/GSA/AI-Assistant-Pilot/wiki/Resources) currently a part of this pilot project (including, but not limited to, Amazon Alexa, Facebook Messenger, Google Assistant, and Microsoft Cortana). For this reason, the possibility of a middleware solution that might act as an abstraction layer between our data and these services is most interesting. However, as a first foray into this field, the NPS team has decided to develop a couple of products for the Amazon Alexa platform.
 
 ## Products
-Amazon's Alexa currently allows for custom skills, smart home skills, flash briefing skills, and video skills. The NPS team developed several flash briefings as well as a custom skill.
+Amazon's Alexa currently allows for custom skills, smart home skills, flash briefing skills, and video skills. The NPS team developed several flash briefings as well as a custom skill for the purposes of this GSA pilot project.
 
 ### NPS Ranger Custom Skill
 The NPS Ranger Alexa skill uses NPS API data to allow a user to ask for a variety of information about national parks including:
