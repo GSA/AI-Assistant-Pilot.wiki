@@ -40,6 +40,8 @@ The NPS Ranger Alexa skill uses NPS API data to allow a user to ask for a variet
 
 Sample code for this custom skill is available. Python code resides in this [nps-alexa-skill repo](https://github.com/tmedgar/nps-alexa-skill). ColdFusion code available in this [NPS-Digital-Assistant-CF repo](https://github.com/stephen-condon/NPS-Digital-Assistant-CF).
 
+An [MP3 recording](http://dotding.com/nps/alexa/assets/media/alexa_interactive_skill_03.mp3) demonstrating the NPS Ranger custom skill is available.
+
 ### Flash Briefing
 Working code has been developed that calls the National Park Service (NPS) API, consumes data for a park, and outputs that data in JSON that is properly formatted for use by a variety of Alexa flash briefings. Examples include:
 * NPS News - Flash briefing in which the five newest news items from across all sites of the National Park Service are pulled from the NPS API.
