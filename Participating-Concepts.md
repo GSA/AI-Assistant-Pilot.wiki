@@ -24,7 +24,6 @@ Included are programs who have requested to participate in the AI Personal Assis
 ### [National Library of Medicine MedlinePlus](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine---MedlinePlus)
 ### [National Park Service](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Park-Service)
 ### [NOAA](https://github.com/GSA/AI-Assistant-Pilot/wiki/NOAA)
-### [Recreation.gov](https://github.com/GSA/AI-Assistant-Pilot/wiki/Recreation.gov)
 ### [State Department Consular Affairs](https://github.com/GSA/AI-Assistant-Pilot/wiki/State-Department-Bureau-of-Consular-Affairs)
 ### [Transportation Security Administration](https://github.com/GSA/AI-Assistant-Pilot/wiki/Transportation-Security-Administration)
 ### [U.S. Postal Service](https://github.com/GSA/AI-Assistant-Pilot/wiki/U.S.-Postal-Service)
