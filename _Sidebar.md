@@ -31,7 +31,6 @@
    * [NARA](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Archives-and-Records-Administration)
    * [NCI](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Cancer-Institute)
    * [NIST](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Institute-of-Standards-and-Technology:-Physical-Measurement-Laboratory)
-   * [Library of Medicine](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Library-of-Medicine---MedlinePlus)
    * [NPS](https://github.com/GSA/AI-Assistant-Pilot/wiki/National-Park-Service)
    * [NOAA](https://github.com/GSA/AI-Assistant-Pilot/wiki/NOAA)
    * [Recreation.gov](https://github.com/GSA/AI-Assistant-Pilot/wiki/Recreation.gov)
