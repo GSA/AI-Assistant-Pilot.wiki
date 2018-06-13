@@ -10,7 +10,7 @@ Sample questions that digital assistants could answer using existing data includ
 * What are the hours for [visitor center] at [park]?
 
 ## Resources
-The NPS has an API and documentation live and accessible at https://developer.nps.gov/api/index.htm.
+The NPS has an API and documentation live and accessible at https://www.nps.gov/subjects/developer/index.htm.
 
 API resources include:
 * **Alerts** - Alerts communicate information about hazardous, potentially hazardous, or changing conditions that may affect a visit to a national park. Alert data includes the type of alert, title, description, and optional link to additional information.
